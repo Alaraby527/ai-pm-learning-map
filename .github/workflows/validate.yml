@@ -1,0 +1,59 @@
+name: Validate & Rebuild
+
+on:
+  push:
+    paths:
+      - 'data/**'
+      - 'build/**'
+      - 'cli/**'
+  pull_request:
+    paths:
+      - 'data/**'
+      - 'build/**'
+      - 'cli/**'
+  schedule:
+    # 每周一 09:00 (UTC) 自动校验链接可达性，防止资源失效
+    - cron: '0 9 * * 1'
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Python deps
+        run: pip install openpyxl
+
+      - name: Validate data structure
+        run: node build/validate.mjs
+
+      - name: Build all outputs
+        run: node build/build.mjs
+
+      - name: Build Excel
+        run: python3 build/build_xlsx.py
+
+      - name: Verify outputs consistency
+        run: python3 build/verify_outputs.py
+
+      - name: Check link reachability
+        # 只在定时任务和手动触发时跑，避免每次 push 都打外部请求
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: node build/validate.mjs --links
+        continue-on-error: true
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: learning-map-dist
+          path: dist/
+          retention-days: 30

@@ -1,0 +1,32 @@
+{
+  "name": "ai-pm-learning-map",
+  "version": "1.0.0",
+  "description": "AI 产品经理学习地图 —— 单一数据源，多端消费",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node build/validate.mjs && node build/build.mjs",
+    "build:xlsx": "python3 build/build_xlsx.py",
+    "build:all": "node build/validate.mjs && node build/build.mjs && python3 build/build_xlsx.py",
+    "verify": "python3 build/verify_outputs.py",
+    "test": "node build/test_progress.mjs && node build/validate.mjs && python3 build/verify_outputs.py",
+    "test:progress": "node build/test_progress.mjs",
+    "validate": "node build/validate.mjs",
+    "validate:links": "node build/validate.mjs --links",
+    "report": "node build/report.mjs",
+    "report:links": "node build/report.mjs --links",
+    "serve": "node build/server.mjs",
+    "cli": "node cli/cli.mjs",
+    "clean": "node -e \"import('node:fs').then(fs=>{fs.rmSync('dist',{recursive:true,force:true});fs.rmSync('.state',{recursive:true,force:true})})\""
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "ai-product-manager",
+    "learning-map",
+    "curriculum",
+    "data-driven"
+  ],
+  "license": "MIT"
+}

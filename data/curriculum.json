@@ -1,0 +1,3093 @@
+{
+  "meta": {
+    "id": "ai-pm-learning-map",
+    "title": "AI 产品经理学习地图",
+    "subtitle": "5 个中文开源仓库融合重组的能力路线",
+    "version": "1.0.0",
+    "schemaVersion": "1.0",
+    "language": "zh-CN",
+    "verifiedAt": "2026-11-24",
+    "generator": "seed.mjs",
+    "description": "按能力阶段而非仓库目录重组的中文 AI 产品经理学习路线，含 6 个能力关卡、5 个横向专题、3 条推荐路线，支持端到端的学习进度追踪。",
+    "progressModel": "module",
+    "features": [
+      "progress-tracking",
+      "multi-format-export",
+      "readonly-api",
+      "cli"
+    ],
+    "stats": {
+      "stages": 6,
+      "modules": 31,
+      "crossCutting": 5,
+      "routes": 3,
+      "resources": 182,
+      "references": 186,
+      "sources": 5
+    }
+  },
+  "sources": [
+    {
+      "id": "xue",
+      "abbr": "学",
+      "name": "learn-ai",
+      "repo": "itshen/learn-ai",
+      "site": "https://xueai.app",
+      "size": "454 课时 / 23 篇章",
+      "count": "454 课时",
+      "updated": "2026-10-23",
+      "license": "AGPL-3.0",
+      "role": "course",
+      "roleLabel": "课程 · 讲原理",
+      "summary": "唯一成体系的课程，交互式幻灯片，覆盖从大模型原理到 Agent Harness 工程",
+      "url": "https://github.com/itshen/learn-ai"
+    },
+    {
+      "id": "wei",
+      "abbr": "维",
+      "name": "AIPM-Wiki",
+      "repo": "archlizheng/AIPM-Wiki",
+      "site": null,
+      "size": "215 篇",
+      "count": "215 篇",
+      "updated": "2026-11-06",
+      "license": "CC BY-NC-SA 4.0",
+      "role": "methodology",
+      "roleLabel": "方法论 · 讲得清",
+      "summary": "唯一的中文原创方法论与面试题库，一手信源核验，结构统一",
+      "url": "https://github.com/archlizheng/AIPM-Wiki"
+    },
+    {
+      "id": "ku",
+      "abbr": "库",
+      "name": "AIPM",
+      "repo": "AI-PM-Wiki/AIPM",
+      "site": "https://aipm.ac",
+      "size": "844 篇",
+      "count": "844 篇",
+      "updated": "2026-11-23",
+      "license": "未声明",
+      "role": "encyclopedia",
+      "roleLabel": "百科 · 查得全",
+      "summary": "广度型百科，覆盖岗位、行业、技术通识与书籍原文",
+      "url": "https://github.com/AI-PM-Wiki/AIPM"
+    },
+    {
+      "id": "ce",
+      "abbr": "册",
+      "name": "playbook",
+      "repo": "yaowenhu-pm/ai-product-playbook",
+      "site": "https://yaowenhu-pm.github.io/ai-product-playbook/",
+      "size": "14 章 + 5 工具 + 2 案例",
+      "count": "21 篇",
+      "updated": "2026-11-01",
+      "license": "MIT",
+      "role": "practice",
+      "roleLabel": "实践 · 做得对",
+      "summary": "在岗实践手册，讲可靠性、成本、采纳与责任边界",
+      "url": "https://github.com/yaowenhu-pm/ai-product-playbook"
+    },
+    {
+      "id": "xuan",
+      "abbr": "选",
+      "name": "awesome-aipm",
+      "repo": "jiaxuan-tao/awesome-ai-product-manager",
+      "site": null,
+      "size": "68 篇笔记 + 40 个项目",
+      "count": "108 篇",
+      "updated": "2026-11-24",
+      "license": "未声明",
+      "role": "frontier",
+      "roleLabel": "前沿 · 跟得上",
+      "summary": "前沿工具地图，覆盖 Agent、MCP、Skill 与开源项目拆解",
+      "url": "https://github.com/jiaxuan-tao/awesome-ai-product-manager"
+    }
+  ],
+  "stages": [
+    {
+      "id": "stage-0",
+      "order": 0,
+      "num": "00",
+      "title": "定位",
+      "tag": "1 天",
+      "duration": "1 天",
+      "key": false,
+      "goal": "判断该不该转、转哪条，说清 AI PM 与传统 PM 的职责差异。",
+      "note": "不要停留超过 2 天——这是最常见的拖延借口。",
+      "map": {
+        "x": 9,
+        "y": 66,
+        "curve": "up"
+      },
+      "unlock": {
+        "requires": [],
+        "waivable": true
+      },
+      "modules": [
+        {
+          "id": "mod-0-1",
+          "order": 1,
+          "title": "先看地图再走路",
+          "note": null,
+          "resources": [
+            {
+              "resourceId": "res-001",
+              "label": "先选一条路"
+            },
+            {
+              "resourceId": "res-002",
+              "label": "达克效应"
+            },
+            {
+              "resourceId": "res-003",
+              "label": "入门路径"
+            },
+            {
+              "resourceId": "res-004",
+              "label": "自学路线"
+            }
+          ]
+        },
+        {
+          "id": "mod-0-2",
+          "order": 2,
+          "title": "AI PM 到底是什么（含祛魅）",
+          "note": "岗位拆成六方向，每方向给「核心工作/场景/能力证据」三列",
+          "resources": [
+            {
+              "resourceId": "res-005",
+              "label": "六类岗位"
+            },
+            {
+              "resourceId": "res-006",
+              "label": "不是什么"
+            },
+            {
+              "resourceId": "res-007",
+              "label": "岗位盘点"
+            },
+            {
+              "resourceId": "res-008",
+              "label": "识别假岗"
+            }
+          ]
+        },
+        {
+          "id": "mod-0-3",
+          "order": 3,
+          "title": "能力自评（先诚实打分）",
+          "note": null,
+          "resources": [
+            {
+              "resourceId": "res-009",
+              "label": "能力模型"
+            },
+            {
+              "resourceId": "res-010",
+              "label": "五维模型"
+            },
+            {
+              "resourceId": "res-011",
+              "label": "多模态清单"
+            }
+          ]
+        },
+        {
+          "id": "mod-0-4",
+          "order": 4,
+          "title": "三条转行路径",
+          "note": null,
+          "resources": [
+            {
+              "resourceId": "res-012",
+              "label": "转型指南"
+            },
+            {
+              "resourceId": "res-013",
+              "label": "团队怎么建"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-1",
+      "order": 1,
+      "num": "01",
+      "title": "技术认知",
+      "tag": "3–4 周",
+      "duration": "3–4 周",
+      "key": false,
+      "goal": "听得懂算法同学的每句话，能自己判断「大概能不能做、大概多少钱」。",
+      "note": "这一关不写代码，只要求理解，不要求实现。",
+      "map": {
+        "x": 26,
+        "y": 34,
+        "curve": "up"
+      },
+      "unlock": {
+        "requires": [
+          "stage-0"
+        ],
+        "waivable": true
+      },
+      "modules": [
+        {
+          "id": "mod-1-1",
+          "order": 1,
+          "title": "大模型是怎么来的",
+          "note": "不懂「Base 模型只会接话茬」，就无法理解幻觉为何必然、RAG 为何有用",
+          "resources": [
+            {
+              "resourceId": "res-014",
+              "label": "词表与训练"
+            },
+            {
+              "resourceId": "res-015",
+              "label": "Base 模型"
+            },
+            {
+              "resourceId": "res-016",
+              "label": "GPT 跃进"
+            },
+            {
+              "resourceId": "res-017",
+              "label": "chat 之谜"
+            },
+            {
+              "resourceId": "res-018",
+              "label": "Chat+"
+            },
+            {
+              "resourceId": "res-019",
+              "label": "怎么工作"
+            },
+            {
+              "resourceId": "res-020",
+              "label": "LLM 基础"
+            }
+          ]
+        },
+        {
+          "id": "mod-1-2",
+          "order": 2,
+          "title": "幻觉：第一性认知",
+          "note": "模型没有「不知道」的概念，置信度不因信息不准确而下降 → 兜底是产品责任",
+          "resources": [
+            {
+              "resourceId": "res-021",
+              "label": "幻觉演示"
+            },
+            {
+              "resourceId": "res-022",
+              "label": "四应对·Prompt"
+            },
+            {
+              "resourceId": "res-023",
+              "label": "四应对·RAG"
+            },
+            {
+              "resourceId": "res-024",
+              "label": "四应对·温度"
+            },
+            {
+              "resourceId": "res-025",
+              "label": "四应对·评测"
+            },
+            {
+              "resourceId": "res-026",
+              "label": "成因缓解"
+            }
+          ]
+        },
+        {
+          "id": "mod-1-3",
+          "order": 3,
+          "title": "Prompt 与上下文工程",
+          "note": "把 Prompt 当「产品配置」，要版本管理、回归测试、灰度",
+          "resources": [
+            {
+              "resourceId": "res-027",
+              "label": "上下文窗口"
+            },
+            {
+              "resourceId": "res-028",
+              "label": "上下文溢出"
+            },
+            {
+              "resourceId": "res-029",
+              "label": "上下文工程"
+            },
+            {
+              "resourceId": "res-030",
+              "label": "结构化输出"
+            },
+            {
+              "resourceId": "res-031",
+              "label": "上下文工程"
+            }
+          ]
+        },
+        {
+          "id": "mod-1-4",
+          "order": 4,
+          "title": "RAG 与检索",
+          "note": "这一块维和库讲得更深，学只给入门直觉",
+          "resources": [
+            {
+              "resourceId": "res-032",
+              "label": "RAG 代价优化"
+            },
+            {
+              "resourceId": "res-033",
+              "label": "什么是 RAG"
+            },
+            {
+              "resourceId": "res-034",
+              "label": "演进到 Agentic"
+            },
+            {
+              "resourceId": "res-035",
+              "label": "生产检查单"
+            },
+            {
+              "resourceId": "res-036",
+              "label": "长上下文vsRAG"
+            },
+            {
+              "resourceId": "res-037",
+              "label": "RAG 检索"
+            }
+          ]
+        },
+        {
+          "id": "mod-1-5",
+          "order": 5,
+          "title": "Agent 与 MCP",
+          "note": null,
+          "resources": [
+            {
+              "resourceId": "res-038",
+              "label": "Agent 入门"
+            },
+            {
+              "resourceId": "res-039",
+              "label": "工具调用"
+            },
+            {
+              "resourceId": "res-040",
+              "label": "ReAct 循环"
+            },
+            {
+              "resourceId": "res-041",
+              "label": "卡死 5 模式"
+            },
+            {
+              "resourceId": "res-042",
+              "label": "Skill 本质"
+            },
+            {
+              "resourceId": "res-043",
+              "label": "Agent 基础"
+            },
+            {
+              "resourceId": "res-044",
+              "label": "MCP"
+            },
+            {
+              "resourceId": "res-045",
+              "label": "Agent 架构"
+            }
+          ]
+        },
+        {
+          "id": "mod-1-6",
+          "order": 6,
+          "title": "模型选型与成本",
+          "note": "技术认知的变现部分——这一模块最容易被跳过，却最值钱",
+          "resources": [
+            {
+              "resourceId": "res-046",
+              "label": "选型 vs 成本"
+            },
+            {
+              "resourceId": "res-047",
+              "label": "2026 模型盘点"
+            },
+            {
+              "resourceId": "res-048",
+              "label": "选型框架"
+            },
+            {
+              "resourceId": "res-049",
+              "label": "质量-成本-延迟"
+            },
+            {
+              "resourceId": "res-050",
+              "label": "模型生态"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-2",
+      "order": 2,
+      "num": "02",
+      "title": "产品定义",
+      "tag": "2–3 周 · 分水岭",
+      "duration": "2–3 周 · 分水岭",
+      "key": true,
+      "goal": "为不确定的能力定义「什么叫做成了」，写成工程师和算法都能执行的文档。",
+      "note": "这一关的产出是文档，不是理解。多数 AI PM 的失败不在不懂技术，而在定义不了「做成了」。",
+      "map": {
+        "x": 43,
+        "y": 66,
+        "curve": "down"
+      },
+      "unlock": {
+        "requires": [
+          "stage-1"
+        ],
+        "waivable": true
+      },
+      "modules": [
+        {
+          "id": "mod-2-1",
+          "order": 1,
+          "title": "需求发现：该不该用 AI",
+          "note": "AI Native 还是 +AI？这个选择决定后面所有设计",
+          "resources": [
+            {
+              "resourceId": "res-051",
+              "label": "需求发现"
+            },
+            {
+              "resourceId": "res-052",
+              "label": "Native vs +AI"
+            },
+            {
+              "resourceId": "res-053",
+              "label": "用户研究"
+            },
+            {
+              "resourceId": "res-054",
+              "label": "Workflow还是Agent"
+            }
+          ]
+        },
+        {
+          "id": "mod-2-2",
+          "order": 2,
+          "title": "评测集 · 最核心的硬技能",
+          "note": "若只保留一个模块，保留这个。三条铁律：没评测集就没有迭代；评测集是刹车片不是脚本；评测集会被污染",
+          "resources": [
+            {
+              "resourceId": "res-055",
+              "label": "从零建评测集"
+            },
+            {
+              "resourceId": "res-056",
+              "label": "Badcase 分析"
+            },
+            {
+              "resourceId": "res-057",
+              "label": "LLM as Judge"
+            },
+            {
+              "resourceId": "res-058",
+              "label": "AI AB 测试"
+            },
+            {
+              "resourceId": "res-059",
+              "label": "三层评估"
+            },
+            {
+              "resourceId": "res-060",
+              "label": "评估框架"
+            },
+            {
+              "resourceId": "res-061",
+              "label": "搭评测集"
+            }
+          ]
+        },
+        {
+          "id": "mod-2-3",
+          "order": 3,
+          "title": "写 AI PRD",
+          "note": "必须含传统 PRD 没有的三章：行为边界、兜底与反馈、信任校准",
+          "resources": [
+            {
+              "resourceId": "res-062",
+              "label": "AI PRD 指南"
+            },
+            {
+              "resourceId": "res-063",
+              "label": "行为边界"
+            },
+            {
+              "resourceId": "res-064",
+              "label": "兜底反馈"
+            },
+            {
+              "resourceId": "res-065",
+              "label": "信任校准"
+            },
+            {
+              "resourceId": "res-066",
+              "label": "PRD"
+            }
+          ]
+        },
+        {
+          "id": "mod-2-4",
+          "order": 4,
+          "title": "数据与标注",
+          "note": null,
+          "resources": [
+            {
+              "resourceId": "res-067",
+              "label": "标注规范"
+            },
+            {
+              "resourceId": "res-068",
+              "label": "冷启动飞轮"
+            },
+            {
+              "resourceId": "res-069",
+              "label": "合规清单"
+            }
+          ]
+        },
+        {
+          "id": "mod-2-5",
+          "order": 5,
+          "title": "成本测算与定价",
+          "note": null,
+          "resources": [
+            {
+              "resourceId": "res-070",
+              "label": "成本入门"
+            },
+            {
+              "resourceId": "res-071",
+              "label": "成本优化"
+            },
+            {
+              "resourceId": "res-072",
+              "label": "定价商业化"
+            },
+            {
+              "resourceId": "res-073",
+              "label": "商业化"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-3",
+      "order": 3,
+      "num": "03",
+      "title": "生产交付",
+      "tag": "3–4 周",
+      "duration": "3–4 周",
+      "key": false,
+      "goal": "把 demo 变成不重、不漏、不静默的稳定系统，对可靠性和成本负责。",
+      "note": "分水岭：你开始对「系统性失败」负责。",
+      "map": {
+        "x": 60,
+        "y": 34,
+        "curve": "up"
+      },
+      "unlock": {
+        "requires": [
+          "stage-2"
+        ],
+        "waivable": true
+      },
+      "modules": [
+        {
+          "id": "mod-3-1",
+          "order": 1,
+          "title": "先判断：要不要 Agent",
+          "note": "常见错误是一上来就上 Agent。多数场景一个固定 Workflow 就够了，且便宜得多",
+          "resources": [
+            {
+              "resourceId": "res-074",
+              "label": "Workflow vs Agent"
+            },
+            {
+              "resourceId": "res-075",
+              "label": "五种 Workflow"
+            },
+            {
+              "resourceId": "res-076",
+              "label": "别用多 Agent"
+            }
+          ]
+        },
+        {
+          "id": "mod-3-2",
+          "order": 2,
+          "title": "Agent 工程实战（37 课）",
+          "note": "一条完整 Alice 开发实录，覆盖生图、Loop、上下文、记忆、多 Agent、权限、MCP",
+          "resources": [
+            {
+              "resourceId": "res-077",
+              "label": "实战开篇"
+            },
+            {
+              "resourceId": "res-078",
+              "label": "为何卡死"
+            },
+            {
+              "resourceId": "res-079",
+              "label": "防呆设计"
+            },
+            {
+              "resourceId": "res-080",
+              "label": "何时多 Agent"
+            },
+            {
+              "resourceId": "res-081",
+              "label": "工具设计"
+            },
+            {
+              "resourceId": "res-082",
+              "label": "Loop 停止"
+            }
+          ]
+        },
+        {
+          "id": "mod-3-3",
+          "order": 3,
+          "title": "工具设计 ACI",
+          "note": null,
+          "resources": [
+            {
+              "resourceId": "res-083",
+              "label": "ACI"
+            },
+            {
+              "resourceId": "res-084",
+              "label": "Think Tool"
+            },
+            {
+              "resourceId": "res-085",
+              "label": "结果契约"
+            },
+            {
+              "resourceId": "res-086",
+              "label": "重试幂等"
+            }
+          ]
+        },
+        {
+          "id": "mod-3-4",
+          "order": 4,
+          "title": "记忆与上下文（工程侧）",
+          "note": null,
+          "resources": [
+            {
+              "resourceId": "res-087",
+              "label": "四层防线"
+            },
+            {
+              "resourceId": "res-088",
+              "label": "长期记忆"
+            },
+            {
+              "resourceId": "res-089",
+              "label": "Session≠Context"
+            },
+            {
+              "resourceId": "res-090",
+              "label": "记忆设计"
+            },
+            {
+              "resourceId": "res-091",
+              "label": "组织记忆"
+            },
+            {
+              "resourceId": "res-092",
+              "label": "mem0 拆解"
+            }
+          ]
+        },
+        {
+          "id": "mod-3-5",
+          "order": 5,
+          "title": "可靠性：不重不漏不静默",
+          "note": "中文资料里对「Agent 系统性失败」讲得最清楚的一篇",
+          "resources": [
+            {
+              "resourceId": "res-093",
+              "label": "可靠性"
+            },
+            {
+              "resourceId": "res-094",
+              "label": "Harness 概论"
+            },
+            {
+              "resourceId": "res-095",
+              "label": "三大模式"
+            },
+            {
+              "resourceId": "res-096",
+              "label": "失败恢复"
+            }
+          ]
+        },
+        {
+          "id": "mod-3-6",
+          "order": 6,
+          "title": "权限、安全与人工接管",
+          "note": null,
+          "resources": [
+            {
+              "resourceId": "res-097",
+              "label": "多大自由"
+            },
+            {
+              "resourceId": "res-098",
+              "label": "弹窗权衡"
+            },
+            {
+              "resourceId": "res-099",
+              "label": "可观测"
+            },
+            {
+              "resourceId": "res-100",
+              "label": "三类风险"
+            },
+            {
+              "resourceId": "res-101",
+              "label": "沙箱隔离"
+            },
+            {
+              "resourceId": "res-102",
+              "label": "权限与交接"
+            },
+            {
+              "resourceId": "res-103",
+              "label": "护栏安全"
+            }
+          ]
+        },
+        {
+          "id": "mod-3-7",
+          "order": 7,
+          "title": "可观测性、指标与上线",
+          "note": null,
+          "resources": [
+            {
+              "resourceId": "res-104",
+              "label": "可观测性"
+            },
+            {
+              "resourceId": "res-105",
+              "label": "评测与观测"
+            },
+            {
+              "resourceId": "res-106",
+              "label": "AI 产品指标"
+            },
+            {
+              "resourceId": "res-107",
+              "label": "延迟成本观测"
+            },
+            {
+              "resourceId": "res-108",
+              "label": "POC 到生产"
+            },
+            {
+              "resourceId": "res-109",
+              "label": "采纳度量"
+            }
+          ]
+        },
+        {
+          "id": "mod-3-8",
+          "order": 8,
+          "title": "端到端实践（唯一必做）",
+          "note": "五源中唯一端到端带验收的实践链：P1 立项 → P2 PRD → P3 评测 → P4 成本采纳，四份文档须共用同一组定义",
+          "resources": [
+            {
+              "resourceId": "res-110",
+              "label": "四课实践"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-4",
+      "order": 4,
+      "num": "04",
+      "title": "体验手艺",
+      "tag": "2–3 周 · 长期",
+      "duration": "2–3 周 · 长期",
+      "key": false,
+      "goal": "别人也能调同一个模型时，让你的产品好用、好看、让人愿意信、愿意付钱。",
+      "note": "前三关决定能不能做出来，这一关决定有没有人用。模型能力不再稀缺时，判断力是唯一护城河。",
+      "map": {
+        "x": 76,
+        "y": 66,
+        "curve": "down"
+      },
+      "unlock": {
+        "requires": [
+          "stage-3"
+        ],
+        "waivable": true
+      },
+      "modules": [
+        {
+          "id": "mod-4-1",
+          "order": 1,
+          "title": "审美：做出有品味的东西",
+          "note": "核心方法：把形容词翻译成规格书。「高级感」不可执行，「正文16px/行高1.7」可执行",
+          "resources": [
+            {
+              "resourceId": "res-111",
+              "label": "判断力涨价"
+            },
+            {
+              "resourceId": "res-112",
+              "label": "AI 味儿"
+            },
+            {
+              "resourceId": "res-113",
+              "label": "层级"
+            },
+            {
+              "resourceId": "res-114",
+              "label": "留白对齐"
+            },
+            {
+              "resourceId": "res-115",
+              "label": "克制"
+            },
+            {
+              "resourceId": "res-116",
+              "label": "一致性"
+            },
+            {
+              "resourceId": "res-117",
+              "label": "验收清单"
+            }
+          ]
+        },
+        {
+          "id": "mod-4-2",
+          "order": 2,
+          "title": "交互：做出好用的东西",
+          "note": null,
+          "resources": [
+            {
+              "resourceId": "res-118",
+              "label": "能跑通之后"
+            },
+            {
+              "resourceId": "res-119",
+              "label": "状态三件套"
+            },
+            {
+              "resourceId": "res-120",
+              "label": "防错可逆"
+            },
+            {
+              "resourceId": "res-121",
+              "label": "设计评估"
+            },
+            {
+              "resourceId": "res-122",
+              "label": "交互设计"
+            }
+          ]
+        },
+        {
+          "id": "mod-4-3",
+          "order": 3,
+          "title": "AI 产品心理学（独家）",
+          "note": "AI 产品流失大多不是因为效果差，而是等待感、失控感、信任崩塌——纯产品问题",
+          "resources": [
+            {
+              "resourceId": "res-123",
+              "label": "感知与等待"
+            },
+            {
+              "resourceId": "res-124",
+              "label": "信任防御"
+            },
+            {
+              "resourceId": "res-125",
+              "label": "心智拟人"
+            },
+            {
+              "resourceId": "res-126",
+              "label": "长期使用"
+            },
+            {
+              "resourceId": "res-127",
+              "label": "付费定价"
+            }
+          ]
+        },
+        {
+          "id": "mod-4-4",
+          "order": 4,
+          "title": "信任校准（关键概念）",
+          "note": "设计目标是「校准」：让用户信任水平匹配产品实际能力。过度信任和不敢用都是失败",
+          "resources": [
+            {
+              "resourceId": "res-065",
+              "label": "信任校准"
+            },
+            {
+              "resourceId": "res-128",
+              "label": "人格工具分层"
+            },
+            {
+              "resourceId": "res-129",
+              "label": "简洁工作台"
+            },
+            {
+              "resourceId": "res-130",
+              "label": "引用与信任"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stage-5",
+      "order": 5,
+      "num": "05",
+      "title": "求职落地",
+      "tag": "2–4 周冲刺",
+      "duration": "2–4 周冲刺",
+      "key": false,
+      "goal": "拿到 offer，并在入职后持续积累而不是原地打转。",
+      "note": "面试题按四类刷，不要顺着目录刷。",
+      "map": {
+        "x": 91,
+        "y": 34,
+        "curve": "up"
+      },
+      "unlock": {
+        "requires": [
+          "stage-4"
+        ],
+        "waivable": true
+      },
+      "modules": [
+        {
+          "id": "mod-5-1",
+          "order": 1,
+          "title": "面试题库（93 篇）",
+          "note": "统一格式：题目 → 考察点 → 参考答案 → 追问延伸 → 相关阅读",
+          "resources": [
+            {
+              "resourceId": "res-131",
+              "label": "题库总览"
+            },
+            {
+              "resourceId": "res-132",
+              "label": "RAG vs 微调"
+            },
+            {
+              "resourceId": "res-133",
+              "label": "评测体系"
+            },
+            {
+              "resourceId": "res-134",
+              "label": "设计电商导购"
+            },
+            {
+              "resourceId": "res-135",
+              "label": "成本降 10 倍"
+            },
+            {
+              "resourceId": "res-136",
+              "label": "AI vs 传统 PM"
+            },
+            {
+              "resourceId": "res-137",
+              "label": "30 道拷问"
+            },
+            {
+              "resourceId": "res-138",
+              "label": "350 题自测"
+            }
+          ]
+        },
+        {
+          "id": "mod-5-2",
+          "order": 2,
+          "title": "面经（19 篇真实一线）",
+          "note": "覆盖字节、美团、百度、小米、理想、商汤、智谱、Kimi、B站、蚂蚁等，2025-10 至 2026-07",
+          "resources": [
+            {
+              "resourceId": "res-139",
+              "label": "面经合集"
+            }
+          ]
+        },
+        {
+          "id": "mod-5-3",
+          "order": 3,
+          "title": "材料准备",
+          "note": null,
+          "resources": [
+            {
+              "resourceId": "res-140",
+              "label": "作品集 Demo"
+            },
+            {
+              "resourceId": "res-141",
+              "label": "项目深挖"
+            },
+            {
+              "resourceId": "res-142",
+              "label": "简历作品集"
+            },
+            {
+              "resourceId": "res-143",
+              "label": "JD 拆解样本"
+            }
+          ]
+        },
+        {
+          "id": "mod-5-4",
+          "order": 4,
+          "title": "入职之后",
+          "note": "别拿到 offer 就结束",
+          "resources": [
+            {
+              "resourceId": "res-144",
+              "label": "3–5 年分水岭"
+            },
+            {
+              "resourceId": "res-145",
+              "label": "晋升"
+            },
+            {
+              "resourceId": "res-146",
+              "label": "职业转型"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "crossCutting": [
+    {
+      "id": "cross-a",
+      "order": 1,
+      "mark": "A",
+      "title": "成本与商业化",
+      "items": [
+        {
+          "resourceId": "res-070",
+          "label": "成本入门"
+        },
+        {
+          "resourceId": "res-147",
+          "label": "多轮为何越来越贵"
+        },
+        {
+          "resourceId": "res-148",
+          "label": "KV Cache"
+        },
+        {
+          "resourceId": "res-149",
+          "label": "最贵的 System Prompt"
+        },
+        {
+          "resourceId": "res-150",
+          "label": "语义层优化"
+        },
+        {
+          "resourceId": "res-151",
+          "label": "图片 Token 也在烧钱"
+        },
+        {
+          "resourceId": "res-072",
+          "label": "定价与商业化"
+        },
+        {
+          "resourceId": "res-152",
+          "label": "平台选型治理"
+        },
+        {
+          "resourceId": "res-153",
+          "label": "延迟即体验"
+        }
+      ]
+    },
+    {
+      "id": "cross-b",
+      "order": 2,
+      "mark": "B",
+      "title": "安全与合规",
+      "items": [
+        {
+          "resourceId": "res-154",
+          "label": "为何被攻击"
+        },
+        {
+          "resourceId": "res-155",
+          "label": "12 个攻击案例"
+        },
+        {
+          "resourceId": "res-156",
+          "label": "三层拦截实战"
+        },
+        {
+          "resourceId": "res-157",
+          "label": "安全四条底线"
+        },
+        {
+          "resourceId": "res-158",
+          "label": "风险分级与责任"
+        },
+        {
+          "resourceId": "res-159",
+          "label": "指令与数据边界"
+        },
+        {
+          "resourceId": "res-069",
+          "label": "合规清单中文版"
+        },
+        {
+          "resourceId": "res-160",
+          "label": "数据隐私"
+        },
+        {
+          "resourceId": "res-161",
+          "label": "Skill 安全治理"
+        }
+      ]
+    },
+    {
+      "id": "cross-c",
+      "order": 3,
+      "mark": "C",
+      "title": "源码与前沿（选修）",
+      "items": [
+        {
+          "resourceId": "res-162",
+          "label": "解剖 DeepSeek Harness（29课）"
+        },
+        {
+          "resourceId": "res-163",
+          "label": "解剖 OpenAI Codex（32课）"
+        },
+        {
+          "resourceId": "res-164",
+          "label": "解剖 Grok Build（25课）"
+        },
+        {
+          "resourceId": "res-165",
+          "label": "Harness 自我改进"
+        },
+        {
+          "resourceId": "res-166",
+          "label": "A2A 互操作协议"
+        },
+        {
+          "resourceId": "res-167",
+          "label": "MCP 九篇专题"
+        },
+        {
+          "resourceId": "res-168",
+          "label": "40 个开源项目拆解"
+        }
+      ]
+    },
+    {
+      "id": "cross-d",
+      "order": 4,
+      "mark": "D",
+      "title": "动手做东西（Vibe Coding）",
+      "items": [
+        {
+          "resourceId": "res-169",
+          "label": "为什么要立规矩"
+        },
+        {
+          "resourceId": "res-170",
+          "label": "四步流程"
+        },
+        {
+          "resourceId": "res-171",
+          "label": "调试铁律：先 Log"
+        },
+        {
+          "resourceId": "res-172",
+          "label": "破坏性操作三道闸"
+        },
+        {
+          "resourceId": "res-173",
+          "label": "从想法到 Demo"
+        },
+        {
+          "resourceId": "res-174",
+          "label": "先看原型再开发"
+        }
+      ]
+    },
+    {
+      "id": "cross-e",
+      "order": 5,
+      "mark": "E",
+      "title": "案例与行业",
+      "items": [
+        {
+          "resourceId": "res-175",
+          "label": "ChatGPT 拆解"
+        },
+        {
+          "resourceId": "res-176",
+          "label": "Claude 与 Anthropic"
+        },
+        {
+          "resourceId": "res-177",
+          "label": "Perplexity"
+        },
+        {
+          "resourceId": "res-178",
+          "label": "Harvey 法律 AI"
+        },
+        {
+          "resourceId": "res-179",
+          "label": "按形态实战"
+        },
+        {
+          "resourceId": "res-180",
+          "label": "金融行业"
+        },
+        {
+          "resourceId": "res-181",
+          "label": "医疗行业"
+        },
+        {
+          "resourceId": "res-182",
+          "label": "实践手记：关系型 AI"
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "route-4w",
+      "title": "四周速通",
+      "subtitle": "赶面试 / 时间极少",
+      "audience": "需要在 1 个月内面试",
+      "caution": "跳过第 4 关与横向 C。面试能过，上手会吃力。",
+      "weeks": [
+        {
+          "week": 1,
+          "label": "第 1 周",
+          "content": "第 0 关 + 第 1 关模块 1.1 / 1.2 / 1.5",
+          "output": "能画链路图、能讲幻觉四应对",
+          "refs": [
+            "stage-0",
+            "mod-1-1",
+            "mod-1-2",
+            "mod-1-5"
+          ]
+        },
+        {
+          "week": 2,
+          "label": "第 2 周",
+          "content": "第 2 关模块 2.1 / 2.2 / 2.3",
+          "output": "一份 30 条评测集 + 一份 AI PRD",
+          "refs": [
+            "mod-2-1",
+            "mod-2-2",
+            "mod-2-3"
+          ]
+        },
+        {
+          "week": 3,
+          "label": "第 3 周",
+          "content": "第 3 关模块 3.1 / 3.5 / 3.6",
+          "output": "能讲可靠性与权限设计",
+          "refs": [
+            "mod-3-1",
+            "mod-3-5",
+            "mod-3-6"
+          ]
+        },
+        {
+          "week": 4,
+          "label": "第 4 周",
+          "content": "第 5 关全部",
+          "output": "四类题各 20 道 + 3 个项目故事",
+          "refs": [
+            "stage-5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "route-12w",
+      "title": "十二周系统",
+      "subtitle": "推荐，零基础转行",
+      "audience": "零基础或跨行转岗",
+      "caution": "W8 末和 W11 末各做一次完整复述，讲不清就回炉。",
+      "weeks": [
+        {
+          "week": 1,
+          "label": "W1 定位",
+          "content": "第 0 关，选方向，能力自评",
+          "output": "明确目标岗位与短板",
+          "refs": [
+            "stage-0"
+          ]
+        },
+        {
+          "week": "2-5",
+          "label": "W2–W5 技术认知",
+          "content": "第 1 关全部 + 横向 A 成本基础",
+          "output": "能画链路、能算账",
+          "refs": [
+            "stage-1",
+            "cross-a"
+          ]
+        },
+        {
+          "week": "6-8",
+          "label": "W6–W8 产品定义",
+          "content": "第 2 关，产出完整文档包（关键期）",
+          "output": "需求分析 + 评测集 + PRD + 成本模型",
+          "refs": [
+            "stage-2"
+          ]
+        },
+        {
+          "week": "9-11",
+          "label": "W9–W11 生产交付",
+          "content": "第 3 关 + 内部服务助手四课（必做）",
+          "output": "四份自洽文档",
+          "refs": [
+            "stage-3",
+            "mod-3-8"
+          ]
+        },
+        {
+          "week": 12,
+          "label": "W12 体验手艺",
+          "content": "第 4 关核心模块 + 补第 5 关材料",
+          "output": "AI 味儿自查清单 + 信任曲线",
+          "refs": [
+            "stage-4",
+            "stage-5"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "route-pro",
+      "title": "在职进阶",
+      "subtitle": "已在岗，缺方法论",
+      "audience": "已在 AI 产品岗，需补短板",
+      "caution": null,
+      "weeks": [
+        {
+          "week": 1,
+          "label": "写不好 PRD / 定义不了验收",
+          "content": "第 2 关模块 2.2、2.3",
+          "output": "可评审的评测集与 PRD",
+          "refs": [
+            "mod-2-2",
+            "mod-2-3"
+          ]
+        },
+        {
+          "week": 2,
+          "label": "项目总在 demo 到生产之间崩",
+          "content": "第 3 关模块 3.5、3.6、3.7 + 册·可靠性",
+          "output": "可靠性清单与权限矩阵",
+          "refs": [
+            "mod-3-5",
+            "mod-3-6",
+            "mod-3-7"
+          ]
+        },
+        {
+          "week": 3,
+          "label": "产品做出来没人用",
+          "content": "第 4 关全部 + 册·采纳度量",
+          "output": "信任曲线与采纳指标",
+          "refs": [
+            "stage-4"
+          ]
+        },
+        {
+          "week": 4,
+          "label": "成本失控",
+          "content": "横向 A 全部",
+          "output": "成本模型与三个降本杠杆",
+          "refs": [
+            "cross-a"
+          ]
+        },
+        {
+          "week": 5,
+          "label": "要做 Agent 平台",
+          "content": "第 3 关 + 横向 C",
+          "output": "平台选型与治理方案",
+          "refs": [
+            "stage-3",
+            "cross-c"
+          ]
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "id": "res-001",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/roadmap.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "先选一条路"
+    },
+    {
+      "id": "res-002",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/0-intro.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "达克效应"
+    },
+    {
+      "id": "res-003",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/00-roadmap/getting-started.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "入门路径"
+    },
+    {
+      "id": "res-004",
+      "sourceId": "ku",
+      "url": "https://aipm.ac/intro/self-study-roadmap/",
+      "type": "wiki",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "自学路线"
+    },
+    {
+      "id": "res-005",
+      "sourceId": "ku",
+      "url": "https://aipm.ac/job/positions/ai-pm/",
+      "type": "wiki",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "六类岗位"
+    },
+    {
+      "id": "res-006",
+      "sourceId": "ku",
+      "url": "https://aipm.ac/intro/what-ai-pm-is-not/",
+      "type": "wiki",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "不是什么"
+    },
+    {
+      "id": "res-007",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/00-roadmap/ai-pm-job-types.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "岗位盘点"
+    },
+    {
+      "id": "res-008",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/00-roadmap/spot-fake-ai-pm-jobs.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "识别假岗"
+    },
+    {
+      "id": "res-009",
+      "sourceId": "ku",
+      "url": "https://aipm.ac/intro/capability.md",
+      "type": "wiki",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "能力模型"
+    },
+    {
+      "id": "res-010",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/00-roadmap/ai-pm-capability-model.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "五维模型"
+    },
+    {
+      "id": "res-011",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/00-roadmap/multimodal-pm-skills.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "多模态清单"
+    },
+    {
+      "id": "res-012",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/00-roadmap/transition-guide.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "转型指南"
+    },
+    {
+      "id": "res-013",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/00-roadmap/ai-pm-team-org-and-roles.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "团队怎么建"
+    },
+    {
+      "id": "res-014",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/1-2-vocab.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "词表与训练"
+    },
+    {
+      "id": "res-015",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/1-2-base.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "Base 模型"
+    },
+    {
+      "id": "res-016",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/1-2-gpt.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "GPT 跃进"
+    },
+    {
+      "id": "res-017",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/1-2-api.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "chat 之谜"
+    },
+    {
+      "id": "res-018",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/1-2-sft.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "Chat+"
+    },
+    {
+      "id": "res-019",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/01-ai-basics/llm/how-llm-works.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "怎么工作"
+    },
+    {
+      "id": "res-020",
+      "sourceId": "ku",
+      "url": "https://aipm.ac/ai/llm-basics/",
+      "type": "wiki",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "LLM 基础"
+    },
+    {
+      "id": "res-021",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/1-2-hallucination.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "幻觉演示"
+    },
+    {
+      "id": "res-022",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/1-2-mitigation-prompt.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "四应对·Prompt"
+    },
+    {
+      "id": "res-023",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/1-2-mitigation-rag.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "四应对·RAG"
+    },
+    {
+      "id": "res-024",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/1-2-mitigation-temp.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "四应对·温度"
+    },
+    {
+      "id": "res-025",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/1-2-mitigation-eval.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "四应对·评测"
+    },
+    {
+      "id": "res-026",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/01-ai-basics/llm/hallucination.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "成因缓解"
+    },
+    {
+      "id": "res-027",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/5-1.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "上下文窗口"
+    },
+    {
+      "id": "res-028",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/5-2.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "上下文溢出"
+    },
+    {
+      "id": "res-029",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/01-ai-basics/prompt-engineering/context-engineering.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "上下文工程"
+    },
+    {
+      "id": "res-030",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/01-ai-basics/prompt-engineering/structured-output.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "结构化输出"
+    },
+    {
+      "id": "res-031",
+      "sourceId": "xuan",
+      "url": "https://github.com/jiaxuan-tao/awesome-ai-product-manager/blob/main/notes/methods/context-engineering-for-ai-products.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "上下文工程"
+    },
+    {
+      "id": "res-032",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/rag-advanced.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "RAG 代价优化"
+    },
+    {
+      "id": "res-033",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/01-ai-basics/llm/what-is-rag.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "什么是 RAG"
+    },
+    {
+      "id": "res-034",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/01-ai-basics/llm/rag-evolution-naive-to-agentic.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "演进到 Agentic"
+    },
+    {
+      "id": "res-035",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/01-ai-basics/llm/production-rag-checklist.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "生产检查单"
+    },
+    {
+      "id": "res-036",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/01-ai-basics/llm/long-context-vs-rag.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "长上下文vsRAG"
+    },
+    {
+      "id": "res-037",
+      "sourceId": "ku",
+      "url": "https://aipm.ac/ai/rag-retrieval/",
+      "type": "wiki",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "RAG 检索"
+    },
+    {
+      "id": "res-038",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/7-1.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "Agent 入门"
+    },
+    {
+      "id": "res-039",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/7-2.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "工具调用"
+    },
+    {
+      "id": "res-040",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/7-4a.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "ReAct 循环"
+    },
+    {
+      "id": "res-041",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/7-4b.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "卡死 5 模式"
+    },
+    {
+      "id": "res-042",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/7-5.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "Skill 本质"
+    },
+    {
+      "id": "res-043",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/01-ai-basics/llm/agent-basics.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "Agent 基础"
+    },
+    {
+      "id": "res-044",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/01-ai-basics/llm/mcp.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "MCP"
+    },
+    {
+      "id": "res-045",
+      "sourceId": "ku",
+      "url": "https://aipm.ac/ai/agent-architecture/",
+      "type": "wiki",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "Agent 架构"
+    },
+    {
+      "id": "res-046",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/cost-eval.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "选型 vs 成本"
+    },
+    {
+      "id": "res-047",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/01-ai-basics/llm/model-landscape.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "2026 模型盘点"
+    },
+    {
+      "id": "res-048",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/02-pm-skills/cost-and-tech/model-selection-framework.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "选型框架"
+    },
+    {
+      "id": "res-049",
+      "sourceId": "xuan",
+      "url": "https://github.com/jiaxuan-tao/awesome-ai-product-manager/blob/main/notes/methods/model-selection-quality-cost-latency.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "质量-成本-延迟"
+    },
+    {
+      "id": "res-050",
+      "sourceId": "ku",
+      "url": "https://aipm.ac/ai/model-ecosystem/",
+      "type": "wiki",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "模型生态"
+    },
+    {
+      "id": "res-051",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/02-pm-skills/prd-and-design/ai-demand-discovery.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "需求发现"
+    },
+    {
+      "id": "res-052",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/02-pm-skills/prd-and-design/ai-native-vs-plus-ai.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "Native vs +AI"
+    },
+    {
+      "id": "res-053",
+      "sourceId": "ku",
+      "url": "https://aipm.ac/pm/user-research/",
+      "type": "wiki",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "用户研究"
+    },
+    {
+      "id": "res-054",
+      "sourceId": "xuan",
+      "url": "https://github.com/jiaxuan-tao/awesome-ai-product-manager/blob/main/notes/methods/workflow-or-agent-product-decision.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "Workflow还是Agent"
+    },
+    {
+      "id": "res-055",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/02-pm-skills/model-evaluation/build-your-eval-set.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "从零建评测集"
+    },
+    {
+      "id": "res-056",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/02-pm-skills/model-evaluation/badcase-analysis.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "Badcase 分析"
+    },
+    {
+      "id": "res-057",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/02-pm-skills/model-evaluation/llm-as-a-judge.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "LLM as Judge"
+    },
+    {
+      "id": "res-058",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/02-pm-skills/model-evaluation/ab-testing-for-ai-products.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "AI AB 测试"
+    },
+    {
+      "id": "res-059",
+      "sourceId": "ku",
+      "url": "https://aipm.ac/ai/evaluation/",
+      "type": "wiki",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "三层评估"
+    },
+    {
+      "id": "res-060",
+      "sourceId": "xuan",
+      "url": "https://github.com/jiaxuan-tao/awesome-ai-product-manager/blob/main/notes/methods/ai-product-evaluation-framework.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "评估框架"
+    },
+    {
+      "id": "res-061",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/build-4.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "搭评测集"
+    },
+    {
+      "id": "res-062",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/02-pm-skills/prd-and-design/ai-prd-guide.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "AI PRD 指南"
+    },
+    {
+      "id": "res-063",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/04-interview/product-design/agent-behavior-boundary-in-prd.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "行为边界"
+    },
+    {
+      "id": "res-064",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/02-pm-skills/prd-and-design/fallback-and-feedback-design.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "兜底反馈"
+    },
+    {
+      "id": "res-065",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/02-pm-skills/prd-and-design/agentic-ux-and-trust-calibration.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "信任校准"
+    },
+    {
+      "id": "res-066",
+      "sourceId": "ku",
+      "url": "https://aipm.ac/pm/prd/",
+      "type": "wiki",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "PRD"
+    },
+    {
+      "id": "res-067",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/02-pm-skills/data-annotation/annotation-guideline.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "标注规范"
+    },
+    {
+      "id": "res-068",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/02-pm-skills/data-annotation/cold-start-and-data-flywheel.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "冷启动飞轮"
+    },
+    {
+      "id": "res-069",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/02-pm-skills/data-annotation/genai-compliance-checklist-cn.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "合规清单"
+    },
+    {
+      "id": "res-070",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/02-pm-skills/cost-and-tech/llm-cost-101.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "成本入门"
+    },
+    {
+      "id": "res-071",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/02-pm-skills/cost-and-tech/cost-optimization.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "成本优化"
+    },
+    {
+      "id": "res-072",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/02-pm-skills/cost-and-tech/ai-pricing-and-monetization.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "定价商业化"
+    },
+    {
+      "id": "res-073",
+      "sourceId": "ku",
+      "url": "https://aipm.ac/pm/monetization/",
+      "type": "wiki",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "商业化"
+    },
+    {
+      "id": "res-074",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/10-1.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "Workflow vs Agent"
+    },
+    {
+      "id": "res-075",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/10-2.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "五种 Workflow"
+    },
+    {
+      "id": "res-076",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/02-pm-skills/ai-product-operations/when-not-to-use-multi-agent.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "别用多 Agent"
+    },
+    {
+      "id": "res-077",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/9-0.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "实战开篇"
+    },
+    {
+      "id": "res-078",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/9-7.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "为何卡死"
+    },
+    {
+      "id": "res-079",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/9-8.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "防呆设计"
+    },
+    {
+      "id": "res-080",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/9-23.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "何时多 Agent"
+    },
+    {
+      "id": "res-081",
+      "sourceId": "ku",
+      "url": "https://aipm.ac/ai/agent-tools/",
+      "type": "wiki",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "工具设计"
+    },
+    {
+      "id": "res-082",
+      "sourceId": "xuan",
+      "url": "https://github.com/jiaxuan-tao/awesome-ai-product-manager/blob/main/notes/agents/agent-loop-stop-and-escalation.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "Loop 停止"
+    },
+    {
+      "id": "res-083",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/10-5.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "ACI"
+    },
+    {
+      "id": "res-084",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/10-6.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "Think Tool"
+    },
+    {
+      "id": "res-085",
+      "sourceId": "xuan",
+      "url": "https://github.com/jiaxuan-tao/awesome-ai-product-manager/blob/main/notes/tools/tool-result-contract-for-agents.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "结果契约"
+    },
+    {
+      "id": "res-086",
+      "sourceId": "xuan",
+      "url": "https://github.com/jiaxuan-tao/awesome-ai-product-manager/blob/main/notes/tools/tool-retry-and-idempotency.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "重试幂等"
+    },
+    {
+      "id": "res-087",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/7-3b.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "四层防线"
+    },
+    {
+      "id": "res-088",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/7-3c.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "长期记忆"
+    },
+    {
+      "id": "res-089",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/10-14.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "Session≠Context"
+    },
+    {
+      "id": "res-090",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/02-pm-skills/ai-product-operations/agent-memory-design.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "记忆设计"
+    },
+    {
+      "id": "res-091",
+      "sourceId": "ce",
+      "url": "https://github.com/yaowenhu-pm/ai-product-playbook/blob/main/platform/01-memory-system.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "组织记忆"
+    },
+    {
+      "id": "res-092",
+      "sourceId": "xuan",
+      "url": "https://github.com/jiaxuan-tao/awesome-ai-product-manager/blob/main/projects/mem0-ai-agent-memory-layer.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "mem0 拆解"
+    },
+    {
+      "id": "res-093",
+      "sourceId": "ce",
+      "url": "https://github.com/yaowenhu-pm/ai-product-playbook/blob/main/platform/03-agent-reliability.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "可靠性"
+    },
+    {
+      "id": "res-094",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/11-1.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "Harness 概论"
+    },
+    {
+      "id": "res-095",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/11-2.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "三大模式"
+    },
+    {
+      "id": "res-096",
+      "sourceId": "xuan",
+      "url": "https://github.com/jiaxuan-tao/awesome-ai-product-manager/blob/main/notes/workflows/agent-compensation-partial-failure-recovery.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "失败恢复"
+    },
+    {
+      "id": "res-097",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/9-27.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "多大自由"
+    },
+    {
+      "id": "res-098",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/9-28.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "弹窗权衡"
+    },
+    {
+      "id": "res-099",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/9-29.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "可观测"
+    },
+    {
+      "id": "res-100",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/10-15.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "三类风险"
+    },
+    {
+      "id": "res-101",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/10-16.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "沙箱隔离"
+    },
+    {
+      "id": "res-102",
+      "sourceId": "ce",
+      "url": "https://github.com/yaowenhu-pm/ai-product-playbook/blob/main/platform/04-permissions-and-handoffs.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "权限与交接"
+    },
+    {
+      "id": "res-103",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/02-pm-skills/ai-product-operations/guardrails-and-agent-security.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "护栏安全"
+    },
+    {
+      "id": "res-104",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/7-6c.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "可观测性"
+    },
+    {
+      "id": "res-105",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/02-pm-skills/ai-product-operations/agent-evaluation-and-observability.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "评测与观测"
+    },
+    {
+      "id": "res-106",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/02-pm-skills/ai-product-operations/ai-product-metrics.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "AI 产品指标"
+    },
+    {
+      "id": "res-107",
+      "sourceId": "ce",
+      "url": "https://github.com/yaowenhu-pm/ai-product-playbook/blob/main/platform/05-latency-cost-observability.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "延迟成本观测"
+    },
+    {
+      "id": "res-108",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/02-pm-skills/ai-product-operations/poc-to-production-adoption.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "POC 到生产"
+    },
+    {
+      "id": "res-109",
+      "sourceId": "ce",
+      "url": "https://github.com/yaowenhu-pm/ai-product-playbook/blob/main/applications/03-adoption-metrics.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "采纳度量"
+    },
+    {
+      "id": "res-110",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/02-pm-skills/practice/README.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "四课实践"
+    },
+    {
+      "id": "res-111",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/taste-1.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "判断力涨价"
+    },
+    {
+      "id": "res-112",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/taste-2.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "AI 味儿"
+    },
+    {
+      "id": "res-113",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/taste-3.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "层级"
+    },
+    {
+      "id": "res-114",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/taste-4.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "留白对齐"
+    },
+    {
+      "id": "res-115",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/taste-5.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "克制"
+    },
+    {
+      "id": "res-116",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/taste-6.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "一致性"
+    },
+    {
+      "id": "res-117",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/taste-final.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "验收清单"
+    },
+    {
+      "id": "res-118",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/ixd-1.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "能跑通之后"
+    },
+    {
+      "id": "res-119",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/ixd-2.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "状态三件套"
+    },
+    {
+      "id": "res-120",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/ixd-3.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "防错可逆"
+    },
+    {
+      "id": "res-121",
+      "sourceId": "ku",
+      "url": "https://aipm.ac/pm/design-evaluation/",
+      "type": "wiki",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "设计评估"
+    },
+    {
+      "id": "res-122",
+      "sourceId": "ku",
+      "url": "https://aipm.ac/pm/design-interaction/",
+      "type": "wiki",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "交互设计"
+    },
+    {
+      "id": "res-123",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/psy-1.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "感知与等待"
+    },
+    {
+      "id": "res-124",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/psy-3.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "信任防御"
+    },
+    {
+      "id": "res-125",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/psy-6.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "心智拟人"
+    },
+    {
+      "id": "res-126",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/psy-8.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "长期使用"
+    },
+    {
+      "id": "res-127",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/psy-14.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "付费定价"
+    },
+    {
+      "id": "res-128",
+      "sourceId": "ce",
+      "url": "https://github.com/yaowenhu-pm/ai-product-playbook/blob/main/platform/02-context-persona-tools.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "人格工具分层"
+    },
+    {
+      "id": "res-129",
+      "sourceId": "ce",
+      "url": "https://github.com/yaowenhu-pm/ai-product-playbook/blob/main/applications/05-task-delegation-and-first-use.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "简洁工作台"
+    },
+    {
+      "id": "res-130",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/03-case-studies/search-and-rec/answer-engine-citation-trust.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "引用与信任"
+    },
+    {
+      "id": "res-131",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/04-interview/README.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "题库总览"
+    },
+    {
+      "id": "res-132",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/04-interview/basics/rag-vs-finetuning.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "RAG vs 微调"
+    },
+    {
+      "id": "res-133",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/04-interview/basics/model-evaluation-system.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "评测体系"
+    },
+    {
+      "id": "res-134",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/04-interview/product-design/design-ecommerce-ai-shopping-guide.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "设计电商导购"
+    },
+    {
+      "id": "res-135",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/04-interview/case-analysis/reduce-llm-cost-10x.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "成本降 10 倍"
+    },
+    {
+      "id": "res-136",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/04-interview/behavioral/ai-pm-vs-traditional-pm.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "AI vs 传统 PM"
+    },
+    {
+      "id": "res-137",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/interview-1.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "30 道拷问"
+    },
+    {
+      "id": "res-138",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/exam.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "350 题自测"
+    },
+    {
+      "id": "res-139",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/04-interview/experiences/README.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "面经合集"
+    },
+    {
+      "id": "res-140",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/04-interview/preparation/portfolio-and-demo.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "作品集 Demo"
+    },
+    {
+      "id": "res-141",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/04-interview/preparation/project-deep-dive.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "项目深挖"
+    },
+    {
+      "id": "res-142",
+      "sourceId": "ku",
+      "url": "https://aipm.ac/job/resume-portfolio/",
+      "type": "wiki",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "简历作品集"
+    },
+    {
+      "id": "res-143",
+      "sourceId": "ku",
+      "url": "https://aipm.ac/job/jd-breakdowns/",
+      "type": "wiki",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "JD 拆解样本"
+    },
+    {
+      "id": "res-144",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/00-roadmap/ai-pm-career-3-to-5-years.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "3–5 年分水岭"
+    },
+    {
+      "id": "res-145",
+      "sourceId": "ku",
+      "url": "https://aipm.ac/job/after-entry/promotion/",
+      "type": "wiki",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "晋升"
+    },
+    {
+      "id": "res-146",
+      "sourceId": "ku",
+      "url": "https://aipm.ac/job/after-entry/career-transition/",
+      "type": "wiki",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "职业转型"
+    },
+    {
+      "id": "res-147",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/8-1.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "多轮为何越来越贵"
+    },
+    {
+      "id": "res-148",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/8-2.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "KV Cache"
+    },
+    {
+      "id": "res-149",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/8-3.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "最贵的 System Prompt"
+    },
+    {
+      "id": "res-150",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/8-7.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "语义层优化"
+    },
+    {
+      "id": "res-151",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/8-5.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "图片 Token 也在烧钱"
+    },
+    {
+      "id": "res-152",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/02-pm-skills/cost-and-tech/agent-platform-selection-and-governance.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "平台选型治理"
+    },
+    {
+      "id": "res-153",
+      "sourceId": "xuan",
+      "url": "https://github.com/jiaxuan-tao/awesome-ai-product-manager/blob/main/notes/methods/ai-product-latency-experience-design.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "延迟即体验"
+    },
+    {
+      "id": "res-154",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/prompt-attack.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "为何被攻击"
+    },
+    {
+      "id": "res-155",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/prompt-attack-cases.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "12 个攻击案例"
+    },
+    {
+      "id": "res-156",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/prompt-defense.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "三层拦截实战"
+    },
+    {
+      "id": "res-157",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/ai-safety-redlines.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "安全四条底线"
+    },
+    {
+      "id": "res-158",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/ai-safety-governance.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "风险分级与责任"
+    },
+    {
+      "id": "res-159",
+      "sourceId": "xuan",
+      "url": "https://github.com/jiaxuan-tao/awesome-ai-product-manager/blob/main/notes/methods/prompt-injection-instruction-data-boundary.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "指令与数据边界"
+    },
+    {
+      "id": "res-160",
+      "sourceId": "ku",
+      "url": "https://aipm.ac/practice/data-privacy/",
+      "type": "wiki",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "数据隐私"
+    },
+    {
+      "id": "res-161",
+      "sourceId": "xuan",
+      "url": "https://github.com/jiaxuan-tao/awesome-ai-product-manager/blob/main/notes/skills/agent-skill-security-and-governance.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "Skill 安全治理"
+    },
+    {
+      "id": "res-162",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/dsh-1.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "解剖 DeepSeek Harness（29课）"
+    },
+    {
+      "id": "res-163",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/codex-01.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "解剖 OpenAI Codex（32课）"
+    },
+    {
+      "id": "res-164",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/12-1.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "解剖 Grok Build（25课）"
+    },
+    {
+      "id": "res-165",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/11-5.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "Harness 自我改进"
+    },
+    {
+      "id": "res-166",
+      "sourceId": "xuan",
+      "url": "https://github.com/jiaxuan-tao/awesome-ai-product-manager/blob/main/notes/agents/a2a-agent-interoperability-protocol.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "A2A 互操作协议"
+    },
+    {
+      "id": "res-167",
+      "sourceId": "xuan",
+      "url": "https://github.com/jiaxuan-tao/awesome-ai-product-manager/tree/main/notes/mcp",
+      "type": "collection",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "MCP 九篇专题"
+    },
+    {
+      "id": "res-168",
+      "sourceId": "xuan",
+      "url": "https://github.com/jiaxuan-tao/awesome-ai-product-manager/tree/main/projects",
+      "type": "collection",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "40 个开源项目拆解"
+    },
+    {
+      "id": "res-169",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/vibe-1.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "为什么要立规矩"
+    },
+    {
+      "id": "res-170",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/vibe-2.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "四步流程"
+    },
+    {
+      "id": "res-171",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/vibe-5.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "调试铁律：先 Log"
+    },
+    {
+      "id": "res-172",
+      "sourceId": "xue",
+      "url": "https://xueai.app/slides/vibe-9.html",
+      "type": "slide",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "破坏性操作三道闸"
+    },
+    {
+      "id": "res-173",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/02-pm-skills/vibe-coding/from-idea-to-demo.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "从想法到 Demo"
+    },
+    {
+      "id": "res-174",
+      "sourceId": "ce",
+      "url": "https://github.com/yaowenhu-pm/ai-product-playbook/blob/main/toolkit/05-prototype-before-development.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "先看原型再开发"
+    },
+    {
+      "id": "res-175",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/03-case-studies/chatbot-assistant/chatgpt.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "ChatGPT 拆解"
+    },
+    {
+      "id": "res-176",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/03-case-studies/chatbot-assistant/claude-anthropic.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "Claude 与 Anthropic"
+    },
+    {
+      "id": "res-177",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/03-case-studies/search-and-rec/perplexity.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "Perplexity"
+    },
+    {
+      "id": "res-178",
+      "sourceId": "wei",
+      "url": "https://github.com/archlizheng/AIPM-Wiki/blob/main/docs/03-case-studies/vertical/harvey-legal-ai.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "Harvey 法律 AI"
+    },
+    {
+      "id": "res-179",
+      "sourceId": "ku",
+      "url": "https://aipm.ac/practice/",
+      "type": "wiki",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "按形态实战"
+    },
+    {
+      "id": "res-180",
+      "sourceId": "ku",
+      "url": "https://aipm.ac/vertical/finance/",
+      "type": "wiki",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "金融行业"
+    },
+    {
+      "id": "res-181",
+      "sourceId": "ku",
+      "url": "https://aipm.ac/vertical/healthcare/",
+      "type": "wiki",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "医疗行业"
+    },
+    {
+      "id": "res-182",
+      "sourceId": "ce",
+      "url": "https://github.com/yaowenhu-pm/ai-product-playbook/blob/main/applications/01-relationship-ai.md",
+      "type": "doc",
+      "verified": true,
+      "checkStatus": 200,
+      "label": "实践手记：关系型 AI"
+    }
+  ]
+}

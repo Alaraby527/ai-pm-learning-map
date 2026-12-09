@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "note": "通关成就。earned 由前端根据进度计算，不存库。"
+  },
+  "badges": [
+    {
+      "id": "badge-first",
+      "name": "启程",
+      "icon": "🚀",
+      "desc": "完成第一个模块",
+      "type": "count",
+      "value": 1
+    },
+    {
+      "id": "badge-stage0",
+      "name": "认清方向",
+      "icon": "🧭",
+      "desc": "通过第 0 关：定位",
+      "type": "stage",
+      "value": "stage-0"
+    },
+    {
+      "id": "badge-stage1",
+      "name": "听得懂",
+      "icon": "🔧",
+      "desc": "通过第 1 关：技术认知",
+      "type": "stage",
+      "value": "stage-1"
+    },
+    {
+      "id": "badge-eval",
+      "name": "评测集建造者",
+      "icon": "📏",
+      "desc": "通过第 2 关：产品定义（分水岭）",
+      "type": "stage",
+      "value": "stage-2",
+      "rare": true
+    },
+    {
+      "id": "badge-prod",
+      "name": "上线者",
+      "icon": "⚙️",
+      "desc": "通过第 3 关：生产交付",
+      "type": "stage",
+      "value": "stage-3"
+    },
+    {
+      "id": "badge-craft",
+      "name": "手艺",
+      "icon": "✨",
+      "desc": "通过第 4 关：体验手艺",
+      "type": "stage",
+      "value": "stage-4"
+    },
+    {
+      "id": "badge-job",
+      "name": "落地",
+      "icon": "🎯",
+      "desc": "通过第 5 关：求职落地",
+      "type": "stage",
+      "value": "stage-5"
+    },
+    {
+      "id": "badge-half",
+      "name": "过半",
+      "icon": "🌗",
+      "desc": "完成 50% 模块",
+      "type": "percent",
+      "value": 50
+    },
+    {
+      "id": "badge-all",
+      "name": "通关",
+      "icon": "🏆",
+      "desc": "完成全部 31 个模块",
+      "type": "percent",
+      "value": 100,
+      "rare": true
+    },
+    {
+      "id": "badge-test",
+      "name": "知己",
+      "icon": "🩺",
+      "desc": "完成水平测试",
+      "type": "placement",
+      "value": true
+    }
+  ]
+}

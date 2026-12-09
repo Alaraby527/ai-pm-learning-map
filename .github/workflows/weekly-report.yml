@@ -1,0 +1,46 @@
+name: Weekly Health Report
+
+on:
+  schedule:
+    # 每周一 02:00 UTC 生成数据健康报告
+    - cron: '0 2 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Generate health report with link check
+        run: node build/report.mjs --links --out report.md
+
+      - name: Upload report
+        uses: actions/upload-artifact@v4
+        with:
+          name: health-report
+          path: report.md
+          retention-days: 90
+
+      - name: Open issue if links are broken
+        if: hashFiles('report.md') != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if grep -q "失效 0 条" report.md; then
+            echo "✅ 全部链接可达，无需处理"
+          else
+            BODY=$(cat report.md)
+            gh issue create \
+              --title "🔗 学习地图链接失效报告 $(date +%Y-%m-%d)" \
+              --body "$BODY" \
+              --label "maintenance" || echo "创建 issue 失败（可能缺 label 权限）"
+          fi
