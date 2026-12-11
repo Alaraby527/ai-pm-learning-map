@@ -1,12 +1,35 @@
-# AI 产品经理学习地图 · 数据驱动版
+# AI 产品经理学习地图
 
-一份**结构化数据集**，加上从它派生的多端产物：网页、Markdown、Excel、CSV、JSON、JSONL、Mermaid、OPML，以及只读 API 与命令行工具。
+**六关闯关地图 · 197 篇知识库全文 · 间隔重复练习场**——纯静态页面，打开即用，学习进度存本机浏览器。
 
-核心设计只有一条：**`data/curriculum.json` 是唯一真相来源**。所有产物都是它的投影，改数据 → 重新生成 → 全端同步，不存在「改了网页忘了改 CSV」的可能。
+**在线使用 → <https://alaraby527.github.io/ai-pm-learning-map/>**
+（需先启用一次：仓库 Settings → Pages → Source 选 **GitHub Actions**，之后每次推送到 main 自动部署）
+
+[![Validate & Rebuild](https://github.com/Alaraby527/ai-pm-learning-map/actions/workflows/validate.yml/badge.svg)](https://github.com/Alaraby527/ai-pm-learning-map/actions/workflows/validate.yml)
+[![Deploy Pages](https://github.com/Alaraby527/ai-pm-learning-map/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/Alaraby527/ai-pm-learning-map/actions/workflows/deploy-pages.yml)
+![内容许可](https://img.shields.io/badge/%E5%86%85%E5%AE%B9-CC%20BY--NC--SA%204.0-orange)
+
+| 闯关地图 | 资料库 | 练习场 |
+|---|---|---|
+| ![闯关地图](docs/screenshots/map.png) | ![资料库](docs/screenshots/library.png) | ![练习场](docs/screenshots/practice.png) |
+
+**里面有什么**
+
+- **闯关地图**：六关蛇形路线（定位 → 技术认知 → 产品定义 → 生产交付 → 体验手艺 → 求职落地），31 个模块逐步解锁，模块勾选联动进度、徽章与连线
+- **资料库**：AIPM-Wiki 197 篇全文站内阅读（逐篇署名，CC BY-NC-SA 4.0）、方法论笔记 15 篇、12 周计划 84 个每日任务、面试题库 20 题、能力自测 15 题、知识卡 10 张
+- **练习场**：41 张复习卡（检索练习 + Leitner 间隔重复，1→2→4→7→15→30 天）、15 道情境判断题、费曼练习
+- **数据工具**：`data/curriculum.json` 唯一真相来源，派生 HTML / MD / Excel / CSV / JSON / JSONL / Mermaid / OPML 与只读 API
+
+> 设计原则：所有产物都是数据集的投影，改数据 → 重新生成 → 全端同步，不存在「改了网页忘了改 CSV」。
+
+## 许可
+
+- 代码：[MIT](LICENSE)
+- 知识库内容：[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh)（来自 archlizheng/AIPM-Wiki，非商业使用需署名，详见 [LICENSE](LICENSE) 内容许可一节）
 
 ---
 
-## 快速开始
+## 快速开始（本地开发）
 
 ```bash
 # 1. 生成全部产物（HTML / MD / CSV / JSON / JSONL / Mermaid / OPML）

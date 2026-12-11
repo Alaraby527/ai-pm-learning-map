@@ -1,0 +1,39 @@
+MIT License
+
+Copyright (c) 2026 Alaraby527
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+------------------------------------------------------------------------------
+
+## 内容许可（与代码许可不同）
+
+本仓库中的**学习内容**（`data/vendor/*.json`、`dist/library/doc/` 下的知识库文档、
+以及 `data/practice.json` 中引用其观点的情境题）来自：
+
+- [archlizheng/AIPM-Wiki](https://github.com/archlizheng/AIPM-Wiki)，采用
+  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh) 授权。
+
+即：这部分内容可以自由分享与改编，但需**署名**、**非商业性使用**、
+并以**相同方式共享**。每一篇文档页面均已注明来源与许可。
+
+其余内容（12 周计划、面试题库、能力自测、知识卡、方法论笔记）来自
+[Alaraby527/aipm-learning-assistant](https://github.com/Alaraby527/aipm-learning-assistant)
+与 [Alaraby527/ai-pm-methodology-notes](https://github.com/Alaraby527/ai-pm-methodology-notes)，
+为仓库作者自有内容。
